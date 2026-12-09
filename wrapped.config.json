@@ -1,0 +1,18 @@
+{
+  "communityName": null,
+  "year": 2026,
+  "timezone": "America/New_York",
+  "exportsDir": "exports",
+  "outDir": "dist",
+  "minMessages": 25,
+  "includeBots": false,
+  "excludeUserIds": [],
+  "showcaseChannelIds": ["1110741926648479864"],
+  "projects": ["InPvP", "ColorGens", "PayNow", "Tebex", "Blockgame Tracker", "Hoplite", "Modrinth", "Hypixel", "Minehut", "MineKeep", "HallowPrison"],
+  "extraTopics": {},
+  "silenceGapMinutes": 120,
+  "autoAdvanceSeconds": 8,
+  "downloadMedia": true,
+  "hideSwearWords": false,
+  "jokes": true
+}

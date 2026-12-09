@@ -1,0 +1,22 @@
+{
+  "name": "discord-wrapped",
+  "version": "1.0.0",
+  "description": "Spotify Wrapped-style year review for a Discord channel, built from DiscordChatExporter JSON exports.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/cli/build.js",
+    "demo": "node src/cli/demo.js",
+    "serve": "node src/cli/serve.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "fflate": "^0.8.4",
+    "html-to-image": "^1.11.13",
+    "stream-json": "^3.9.0"
+  }
+}
